@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mouse events</title>
+<script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+</head>
+<body>
+<button id="aa">Hello</button>
+<button id="bb">Hello2</button>
+<button id="cc">Mouse Enter</button><br><br>
+<button id="dd"> Mouse Leave</button>
+    <script>
+$(document).ready(function(){
+
+$("#aa").click(function(){
+alert("You clicked on hello");
+});
+
+$("#bb").dblclick(function(){
+alert("Doubleclicked on hello2");
+});
+
+$("#cc").mouseenter(function(){
+alert("mouse entr triggred");
+});
+
+$("#dd").mouseleave(function(){
+alert("Mouse leave trigged");
+
+});
+
+});
+
+        </script>
+</body>
+</html>
